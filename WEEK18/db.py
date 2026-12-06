@@ -1,7 +1,8 @@
 import sqlite3
+DB_PATH = "notes.db"
 
 def get_connection():
-    return sqlite3.connect("notes.db")
+    return sqlite3.connect(DB_PATH)
 
 def row_to_note(row):
     return {"id": row[0], "text": row[1]}
